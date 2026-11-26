@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "packageName": "com.metosapps.weatherlive",
   "store": "galaxy",
-  "revision": 4,
+  "revision": 5,
   "ads": {
     "mode": "production",
-    "enabled": false,
+    "enabled": true,
     "banner": {
-      "enabled": false,
+      "enabled": true,
       "unitId": "ca-app-pub-8624552062564321/1860285612"
     },
     "native": {
-      "enabled": false,
+      "enabled": true,
       "unitId": "ca-app-pub-8624552062564321/1780480282"
     },
     "interstitial": {
-      "enabled": false,
+      "enabled": true,
       "unitId": "ca-app-pub-8624552062564321/6701634470",
       "minIntervalSeconds": 180
     },
